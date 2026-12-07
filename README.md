@@ -129,7 +129,5 @@ flowchart TD
 
 <br>
 
-> 본 프로젝트는 2024년 개발 당시의 구현 환경 및
-> 서비스 연동 경험을 기록한 프로젝트입니다.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=16324F&height=100&section=footer" width="100%"/>

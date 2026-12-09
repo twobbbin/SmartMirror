@@ -20,16 +20,16 @@ Raspberry Pi와 MagicMirror²를 기반으로 일상생활에 필요한
 정보를 제공하고, 음성 명령을 통해 음악 재생과 다양한
 서비스를 이용할 수 있도록 구현한 IoT 스마트 미러입니다.
 
+<p align="center">
+  <img src="./readme_assets/smart-mirror.png" width="60%"/>
+</p>
+
 | 항목 | 내용 |
 | :--- | :--- |
 | 개발 기간 | 2024.04.01 ~ 2024.06.17 |
 | 개발 인원 | 3명 |
 | 프로젝트 유형 | IoT 팀 프로젝트 |
 | 담당 역할 | 음성인식 및 외부 서비스 연동 |
-
-<p align="center">
-  <img src="./readme_assets/smart-mirror.png" width="60%"/>
-</p>
 
 <br>
 

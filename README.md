@@ -82,21 +82,21 @@ Raspberry Pi와 MagicMirror²를 기반으로 일상생활에 필요한
 
 음성 명령을 통해 날씨 정보를 확인할 수 있습니다.
 
-- [날씨 호출 시연 영상](./readme_assets/weather-demo.mp4)
+- [날씨 호출 시연 영상](./readme_assets/weather.mp4)
 
 ### 03. Spotify Music Control
 
 Spotify 서비스를 연동하여 음성 명령으로 음악을
 검색하고 재생하거나 제어할 수 있습니다.
 
-- [음악 재생 시연 영상](./readme_assets/music-demo.mp4)
+- [음악 재생 시연 영상](./readme_assets/music.mp4)
 
 ### 04. Google Assistant Conversation
 
 호출 키워드를 통해 Google Assistant를 활성화하고,
 사용자의 음성 명령에 대한 응답을 제공합니다.
 
-- [Google Assistant 대화 시연 영상](./readme_assets/conversation-demo.mp4)
+- [Google Assistant 대화 시연 영상](./readme_assets/conversation.mp4)
 
 <br>
 

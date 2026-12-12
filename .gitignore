@@ -1,0 +1,12 @@
+# Local credentials and build outputs
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+tokens.json
+*.user
+.vs/
+[Bb]in/
+[Oo]bj/
+node_modules/
